@@ -254,6 +254,16 @@
       "permanent": true
     },
     {
+      "source": "/gagueira-diagnostico-e-tratamento",
+      "destination": "/fluencia-e-gagueira/",
+      "permanent": true
+    },
+    {
+      "source": "/gagueira-diagnostico-e-tratamento/",
+      "destination": "/fluencia-e-gagueira/",
+      "permanent": true
+    },
+    {
       "source": "/fluencia",
       "destination": "/fluencia-e-gagueira/",
       "permanent": true
